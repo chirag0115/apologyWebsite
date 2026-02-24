@@ -1,0 +1,124 @@
+  <!DOCTYPE html>
+<html>
+<head>
+<title>I’m Truly Sorry 🤍</title>
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to right, #ffdde1, #ee9ca7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  text-align: center;
+}
+
+.slide {
+  display: none;
+  background: white;
+  width: 85%;
+  max-width: 500px;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.active {
+  display: block;
+}
+
+h1 {
+  color: #ff4d6d;
+}
+
+p {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 10px;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.yes {
+  background: #ff4d6d;
+  color: white;
+}
+
+.no {
+  background: #ccc;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+</style>
+</head>
+<body>
+
+<!-- Slide 1 -->
+<div class="slide active" id="slide1">
+<h1>I’m Truly Sorry vishwaaa 🤍</h1>
+<p>
+A time a khabar nahi mara magaj ma su chali rahyu hatu but santi thi vicharya baad mane realize thayu ke hu wrong hato. Tane hurt karvano maro koi intention nohto and mane aa puri vaat no regret chee.
+</p>
+<p>Do you want to continue? 🥺</p>
+<button class="yes" onclick="nextSlide(2)">Yes</button>
+<button class="no" onmouseover="moveButton(this)">No</button>
+</div>
+
+<!-- Slide 2 -->
+<div class="slide" id="slide2">
+<h1>Please Read This 🤍</h1>
+<p>
+You are genuinely important to me Vishwaaa. Your company, your presence and our friendship very mean a lot. Me je karyu a thikk nohtu and mane a vaat no regret b che to please mane maaf kari dejee.
+</p>
+<p>Do you want to continue? 👀</p>
+<button class="yes" onclick="nextSlide(3)">Yes</button>
+<button class="no" onmouseover="moveButton(this)">No</button>
+</div>
+
+<!-- Slide 3 -->
+<div class="slide" id="slide3">
+<h1>🤍👀</h1>
+<p>
+Mane khabar che ke me tara jode khotu karyu che pn yaar mane apdi aa friendship joii che mane tari aa company joii che aa thaya baad I know tu mara thi bahu j gusse choo but mane khub regret chee. Have koi change thava nu nahi je thayu a thayi gyu but tu aa tara immature one kind of gandaa friend ne ek chance naii aapee pleaseee........🥲👀
+</p>
+<p>Do you want to continue? 🥺</p>
+<button class="yes" onclick="nextSlide(4)">Yes</button>
+<button class="no" onmouseover="moveButton(this)">No</button>
+</div>
+
+<!-- Slide 4 -->
+<div class="slide" id="slide4">
+<h1>Thank youuuuuuuu vishwaaaaa....👀✨️</h1>
+<p>
+Thankkk youuu mane ek chance apava mate ane hu tara a decision ni respect b karu chu. Mummy kasam biji vaar nai thaii aavuu atle sooooo sorryyyyyy Vishwaaa.....✨️🙃
+<br><br>
+I know ke tu manis nahi haji but mane vishwas che ke ek divas avo avse jiyare tu mane sache maaf kari dais ane mane a divas no wait rehsee.
+</p>
+</div>
+
+<script>
+function nextSlide(num) {
+  document.querySelectorAll('.slide').forEach(slide => {
+    slide.classList.remove('active');
+  });
+  document.getElementById('slide' + num).classList.add('active');
+}
+
+function moveButton(button) {
+  button.style.position = "absolute";
+  button.style.top = Math.random() * window.innerHeight + "px";
+  button.style.left = Math.random() * window.innerWidth + "px";
+}
+</script>
+
+</body>
+</html>
